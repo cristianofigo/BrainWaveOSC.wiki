@@ -18,4 +18,9 @@ reiniciar o sistema e emparelhar novamente para que o sistema reinstale os drive
 drivers que apareceram do MindWave (um como dispositivo de audio e o outro como "equipamento")
 - Criação primeiro vídeo documentando.
 
+Terça 17/01/22
+
+- Experimento sonificação 1:
+  - /attention : mapeada para pitchs de um sintetizador [s_ejun] (rjdj lib), com delay/feedback (rjdj lib)
+  - / 
 
