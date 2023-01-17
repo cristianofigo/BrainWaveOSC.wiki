@@ -14,7 +14,8 @@ Segunda 16/01/22
 - Problema de conexão do dispositivo com windows - continuava emparelhando o bluetooh mas os dados
 não estava chegando no BrainWaveOSC, a solução é deletar o dispositivo no gerenciador de dispositivos,
 reiniciar o sistema e emparelhar novamente para que o sistema reinstale os drivers 
-(solução: https://support.microsoft.com/pt-br/windows/corrigir-problemas-de-bluetooth-no-windows-723e092f-03fa-858b-5c80-131ec3fba75c#WindowsVersion=Windows_10)
+(solução: https://support.microsoft.com/pt-br/windows/corrigir-problemas-de-bluetooth-no-windows-723e092f-03fa-858b-5c80-131ec3fba75c#WindowsVersion=Windows_10) (obs: durante o emparelhamento foi necessário emparelhar os dois
+drivers que apareceram do MindWave (um como dispositivo de audio e o outro como "equipamento")
 - Criação primeiro vídeo documentando.
 
 
