@@ -8,3 +8,13 @@ com o dispositivo: https://store.neurosky.com/products/neuroexperimenter?_pos=1&
 - Conexão com Pd;
 - Uso de objetos OSC da Biblioteca ELSE: https://github.com/porres/pd-else
 
+Segunda 16/01/22
+
+- Testes de mapeamento e sonificação com diferentes bibliotecas no Pd (else, mapping, rj, etc..)
+- Problema de conexão do dispositivo com windows - continuava emparelhando o bluetooh mas os dados
+não estava chegando no BrainWaveOSC, a solução é deletar o dispositivo no gerenciador de dispositivos,
+reiniciar o sistema e emparelhar novamente para que o sistema reinstale os drivers 
+(solução: https://support.microsoft.com/pt-br/windows/corrigir-problemas-de-bluetooth-no-windows-723e092f-03fa-858b-5c80-131ec3fba75c#WindowsVersion=Windows_10)
+- Criação primeiro vídeo documentando.
+
+
